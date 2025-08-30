@@ -1,0 +1,16 @@
+{
+  "name": "voiceassistant",
+  "version": "1.0.0",
+  "description": "A desktop assistant powered by Electron and ElevenLabs.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "electron": "^31.0.2"
+  }
+}
